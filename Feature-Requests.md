@@ -7,3 +7,6 @@ Description goes here.
 
 
 # Requested Features
+
+## Auto-load package.json
+I'm looking for a feature that the app automaticly load **package.json** and get the configuration into the app when I determined the Project Directory
