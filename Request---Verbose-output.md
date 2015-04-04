@@ -1,0 +1,3 @@
+Could you create a verbose mode which will allow the user to get a high level output of what is going on. Maybe a debug level would be helpful as well to show a full debug output.
+
+I am having issues on my Linux box where the cmd program is failing silently with no outputs created. I have no idea what the underlying issue is. With a verbose and/or debug output I could make more progress narrowing in on the issue.
