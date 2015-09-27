@@ -28,3 +28,23 @@ You can just put the app where ever you want and double click to run it.
 [Windows 7+ download - v0.2.5b](http://www.mediafire.com/download/6nmp09ruxy62l72/Web2ExeWin-v0.2.5b-url.zip)
 
 [Windows 7+ download - v0.2.4b](http://www.mediafire.com/download/oe2fdtaadw13ar8/Web2ExeWin-v0.2.4b.zip)
+
+
+
+Double click the Web2Exe.exe file inside the extracted folder.
+
+####Linux
+
+[Ubuntu 14.04 - v0.2.6b](http://www.mediafire.com/download/1rv5ubl6v68sgvx/Web2ExeLinux-v0.2.6b.zip)
+
+[Ubuntu 14.04 - v0.2.5b](http://www.mediafire.com/download/seuu5bnwhc8dbd4/Web2ExeLinux-v0.2.5b.zip)
+
+[Ubuntu 14.04 - v0.2.3b](http://www.mediafire.com/download/74t8hhsf3mo00je/Web2ExeLinux-v0.2.3b.zip)
+
+
+Give the executable permissions to execute and then run it:
+
+```
+chmod +x web2exe
+./web2exe
+```
