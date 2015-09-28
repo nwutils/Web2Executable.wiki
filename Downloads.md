@@ -10,11 +10,11 @@
 
 ####Mac OS X
 
+[Mac OS X 10.7+ download - v0.2.6b](http://www.mediafire.com/download/s3vfvbwavgzv70b/Web2ExeMac-v0.2.6b.zip)
+
 [Mac OS X 10.7+ download - v0.2.4b](http://www.mediafire.com/download/vv1g29x5l324sge/Web2ExeMac-v0.2.4b.zip)
 
 [Mac OS X 10.7+ download - v0.2.3b](http://www.mediafire.com/download/xq55xg0xnxrl0a9/Web2ExeMac-v0.2.3b.zip)
-
-[Mac OS X 10.7+ download - v0.2.2b](http://www.mediafire.com/download/skxz77undtxvp5o/Web2ExeMac-v0.2.2b.zip)
 
 
 You can just put the app where ever you want and double click to run it.
