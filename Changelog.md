@@ -1,3 +1,6 @@
+v0.2.7b
+- Added ability for exporting Mac apps to use uncompressed folders
+
 v0.2.6b
 - Fixed issue with not treating trust anchors as a list
 
