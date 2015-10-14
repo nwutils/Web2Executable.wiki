@@ -1,3 +1,7 @@
+### All of the fields are greyed out and unresponsive, what do I do?
+
+This is a current UX design flaw that makes it unclear what to do when opening Web2Executable. Simply open up a folder using the "File" menu bar item and all of the fields should now be editable.
+
 ### Web2Executable says the export is completed, but there's nothing in the output folder.
 
 This is an issue with the app's error reporting. It will sometimes fail silently and I'm currently working to address the issue. However, from issues filed about this problem, it's likely you have some node_modules that were inproperly removed. Be sure to remove node modules installed with npm using `npm uninstall <package-name>`.
