@@ -1,4 +1,4 @@
-v0.2.7b
+v0.2.8b
 - Fixed a bug that caused grayed out fields when icons were misplaced upon opening a project
 
 v0.2.7b
