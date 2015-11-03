@@ -1,4 +1,7 @@
 v0.2.7b
+- Fixed a bug that caused grayed out fields when icons were misplaced upon opening a project
+
+v0.2.7b
 - Added ability for exporting Mac apps to use uncompressed folders
 
 v0.2.6b
