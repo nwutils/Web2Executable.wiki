@@ -1,3 +1,7 @@
+v0.2.9b
+- Fixed a bug that causes the command line version of Web2Exe not to export anything
+- Fixed some exporting issues with the cmd version.
+
 v0.2.8b
 - Fixed a bug that caused grayed out fields when icons were misplaced upon opening a project
 
