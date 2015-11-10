@@ -30,7 +30,9 @@ You can just put the app where ever you want and double click to run it.
 
 ####Windows
 
-[Windows 7+ installer download - v0.2.8b](http://www.mediafire.com/download/7en3z4dcv3ssrdz/Web2Exe-Setup.zip)
+[Windows 7+ installer download - v0.2.9b](http://www.mediafire.com/download/7en3z4dcv3ssrdz/Web2Exe-Setup.zip)
+
+[Windows 7+ download - v0.2.9b](http://www.mediafire.com/download/jgkpavqwvhmpfyc/Web2ExeWin-v0.2.9b.zip)
 
 [Windows 7+ download - v0.2.8b](http://www.mediafire.com/download/nswn3z223i8j2yi/Web2ExeWin-v0.2.8b.zip)
 
