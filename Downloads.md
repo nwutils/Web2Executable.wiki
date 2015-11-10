@@ -1,10 +1,10 @@
 ###CMD
 
-[Windows 7+ Download](http://www.mediafire.com/download/r9rawa9qorlfa79/Web2ExeWin-CMD.zip)
+[Windows 7+ Download (Latest)](http://www.mediafire.com/download/r9rawa9qorlfa79/Web2ExeWin-CMD.zip)
 
-[Mac OS X 10.6+ download](http://www.mediafire.com/download/esyz3z3ij0qrt64/Web2ExeMac-CMD.zip)
+[Mac OS X 10.6+ download (Latest)](http://www.mediafire.com/download/esyz3z3ij0qrt64/Web2ExeMac-CMD.zip)
 
-[Ubuntu 14.04 download](http://www.mediafire.com/download/vet95whim6g8x55/Web2ExeLinux-CMD.zip)
+[Ubuntu 14.04 download (Latest)](http://www.mediafire.com/download/vet95whim6g8x55/Web2ExeLinux-CMD.zip)
 
 ###GUI
 
