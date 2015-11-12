@@ -53,6 +53,8 @@ Double click the Web2Exe.exe file inside the extracted folder.
 
 ####Linux
 
+[Ubuntu 14.04 - v0.3.0b](http://www.mediafire.com/download/5dsveuj852khp4c/Web2ExeLinux-v0.3.0b.zip)
+
 [Ubuntu 14.04 - v0.2.9b](http://www.mediafire.com/download/mna3bb5u33i3069/Web2ExeLinux-v0.2.9b.zip)
 
 [Ubuntu 14.04 - v0.2.7b](http://www.mediafire.com/download/4zfrvf7np46mbv3/Web2ExeLinux-v0.2.7b.zip)
