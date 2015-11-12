@@ -1,3 +1,8 @@
+v0.3.0b
+- Fixed a bug that stopped compressing from working
+- Added ability to add scripts (python, bash, or bat) that will execute after exports
+- A few minor bug fixes
+
 v0.2.9b
 - Fixed a bug that causes the command line version of Web2Exe not to export anything
 - Fixed some exporting issues with the cmd version.
