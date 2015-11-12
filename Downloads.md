@@ -10,6 +10,8 @@
 
 ####Mac OS X
 
+[Mac OS X 10.10 download - v0.3.1b](http://www.mediafire.com/download/5nuudd1tnk9f42u/Web2ExeMac-v0.3.1b.zip)
+
 [Mac OS X 10.10 download - v0.3.0b](http://www.mediafire.com/download/dh0amgnmme9ia53/Web2ExeMac-v0.3.0b.zip)
 
 [Mac OS X 10.10 download - v0.2.9b](http://www.mediafire.com/download/m7t3jaf010nb337/Web2ExeMac-v0.2.9b.zip)
