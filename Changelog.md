@@ -1,3 +1,8 @@
+v0.3.1b
+- Fixed a bug with loading the compression slider
+- Fixed a bug with loading images
+- Fixed the overall path bug that tried to combine the project path with the absolute path
+
 v0.3.0b
 - Fixed a bug that stopped compressing from working
 - Added ability to add scripts (python, bash, or bat) that will execute after exports
