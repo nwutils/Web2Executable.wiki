@@ -27,7 +27,9 @@ You can just put the app where ever you want and double click to run it.
 
 ####Windows
 
-[Windows 7+ installer download - v0.3.1b](http://www.mediafire.com/download/7en3z4dcv3ssrdz/Web2Exe-Setup.zip)
+[Windows 7+ installer download - v0.3.2b](http://www.mediafire.com/download/7en3z4dcv3ssrdz/Web2Exe-Setup.zip)
+
+[Windows 7+ download - v0.3.2b](http://www.mediafire.com/download/7hj58c1kibrkhic/Web2ExeWin-v0.3.2b.zip)
 
 [Windows 7+ download - v0.3.1b](http://www.mediafire.com/download/fdzveorwdewes6k/Web2ExeWin-v0.3.1b.zip)
 
@@ -43,6 +45,8 @@ You can just put the app where ever you want and double click to run it.
 Double click the Web2Exe.exe file inside the extracted folder.
 
 ####Linux
+
+[Ubuntu 14.04 - v0.3.2b](http://www.mediafire.com/download/7xx345lfo7c4obs/Web2ExeLinux-v0.3.2b.zip)
 
 [Ubuntu 14.04 - v0.3.1b](http://www.mediafire.com/download/uv3wn0az6aood9p/Web2ExeLinux-v0.3.1b.zip)
 
