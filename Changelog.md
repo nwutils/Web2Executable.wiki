@@ -1,3 +1,6 @@
+v0.3.2b
+- Fixed a bug with exporting due to a timestamp issues on some platforms.
+
 v0.3.1b
 - Fixed a bug with loading the compression slider
 - Fixed a bug with loading images
