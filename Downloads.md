@@ -1,3 +1,6 @@
+##Deprecated!
+Use [Releases](https://github.com/jyapayne/Web2Executable/releases) for future updates!
+
 ###CMD
 
 [Windows 7+ Download (Latest)](http://www.mediafire.com/download/r9rawa9qorlfa79/Web2ExeWin-CMD.zip)
