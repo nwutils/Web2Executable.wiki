@@ -4,7 +4,7 @@ This is a current UX design flaw that makes it unclear what to do when opening W
 
 ### What is my exported exe/app licensed under?
 
-Unless you explicitly decide to include the LGPL licensed functionality of ffmpegsumo (mp3, mp4, etc) via compiling your own version, your exported exe should be under this license: https://github.com/nwjs/nw.js/blob/nw13/LICENSE
+Unless you explicitly decide to include the LGPL/GPL licensed functionality of ffmpegsumo (mp3, mp4, etc) via compiling your own version, your exported exe should be under this license: https://github.com/nwjs/nw.js/blob/nw13/LICENSE
 
 ### Web2Executable says the export is completed, but there's nothing in the output folder.
 
