@@ -57,3 +57,7 @@ If you fill out "Mac Icon", this will convert the icon from png or jpeg to icns 
 ### Why don't you replace icons for Linux?
 
 Linux executables don't use icons, so there's nothing to replace. If you want to set an icon for when the app is running for Linux, simply fill out the "Window Icon" field.
+
+### Can I use PHP with Web2Executable?
+
+Yes, but it's generally recommended to use Node instead since it's easier and can be directly embedded into the HTML. But if you don't mind using some hacks and calling the PHP binary from Node, then there's an issue [here](https://github.com/jyapayne/Web2Executable/issues/73) that describes how to get it set up.
