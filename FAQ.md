@@ -1,3 +1,7 @@
+### How do I access Dev tools in my build?
+
+You must use the "SDK build" in the download settings. This build of NW.js will allow you to debug your app and should not be used for production. You can access the console using the F12 key or ⌘+⌥+i on Mac as specified [here](http://docs.nwjs.io/en/latest/For%20Users/Debugging%20with%20DevTools/)
+
 ### All of the fields are greyed out and unresponsive, what do I do?
 
 This is a current UX design flaw that makes it unclear what to do when opening Web2Executable. Simply open up a folder using the "File" menu bar item and all of the fields should now be editable.
